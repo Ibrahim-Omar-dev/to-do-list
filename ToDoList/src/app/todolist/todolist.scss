@@ -1,0 +1,55 @@
+.todolist {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+
+    border: 1px solid #ccc;
+    padding: 10px 20px;
+    width: 300px;
+    box-shadow: 10px 10px 10px #ccc;
+}
+.todolist h1 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: orangered;
+}
+.form
+{
+    display: flex;
+    justify-content: center;
+    margin-bottom: 20px;
+    align-items: center;
+}
+.todolist input[type="text"] {
+    padding: 10px;
+    margin-right: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    outline: none;
+}
+.todolist button {
+    padding: 10px 15px;
+    background-color: orangered;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+.todolist p{
+    text-align: center;
+    color: gray;
+}
+.todolist ul {
+    list-style-type: none;
+    padding-left:20px ;
+}
+.todolist li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
